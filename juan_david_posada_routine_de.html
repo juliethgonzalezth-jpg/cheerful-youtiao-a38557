@@ -1,0 +1,1224 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Juan David Posada – Performance & Regenerationsroutine 2026 | Pure Supplements</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Bebas+Neue&family=Playfair+Display:wght@700&display=swap');
+
+    /* ══════════════════════════════════════════════════════════════
+       PURE SUPPLEMENTS BRAND PALETTE  — Tagversion (Hell)
+       Gold:   #B8841C  |  Gold-Akzent: #C4952A  |  Rot: #C8102E
+       Hintergrund: #F7F4EE  |  Karte: #FFFFFF
+    ══════════════════════════════════════════════════════════════ */
+    :root {
+      --gold:    #B8841C;
+      --gold2:   #C4952A;
+      --gold3:   #96680E;
+      --red:     #C8102E;
+      --dark:    #F7F4EE;
+      --card:    #FFFFFF;
+      --card2:   #F0EBE0;
+      --border:  #E4D8BE;
+      --border2: #D8CCAA;
+      --muted:   #8A7040;
+      --text:    #1E1A0C;
+      --white:   #FFFFFF;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--dark);
+      color: var(--text);
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+    }
+
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { color: var(--gold2); text-decoration: underline; }
+
+    /* ── TOP SPONSOR BAR ──────────────────────────────────────── */
+    .sponsor-bar {
+      background: #FFFFFF;
+      border-bottom: 1px solid #E4D8BE;
+      padding: 12px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .sponsor-logos {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+    .logo-divider {
+      width: 1px;
+      height: 36px;
+      background: #E4D8BE;
+    }
+    .sponsor-label {
+      font-size: 9px;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: #9A8050;
+      margin-bottom: 4px;
+    }
+    .pdf-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold3) 100%);
+      color: #080808;
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      padding: 9px 20px;
+      border-radius: 6px;
+      border: none;
+      cursor: pointer;
+      transition: opacity .2s;
+      text-decoration: none;
+    }
+    .pdf-btn:hover { opacity: .85; text-decoration: none; color: #080808; }
+
+    /* ── HERO ─────────────────────────────────────────────────── */
+    .hero {
+      background: linear-gradient(160deg, #F2EDE0 0%, #EDE5CC 55%, #F2EDE0 100%);
+      border-bottom: 1px solid #E4D8BE;
+      padding: 72px 40px 64px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(ellipse 70% 45% at 50% 0%, rgba(196,149,42,.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-tag {
+      display: inline-block;
+      background: rgba(196,149,42,.12);
+      border: 1px solid rgba(196,149,42,.3);
+      color: var(--gold2);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      padding: 5px 14px;
+      border-radius: 100px;
+      margin-bottom: 28px;
+    }
+    .hero h1 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(40px, 7vw, 76px);
+      letter-spacing: .03em;
+      color: #1A1500;
+      line-height: 1;
+      margin-bottom: 6px;
+    }
+    .hero h1 span { color: var(--gold2); }
+    .hero-sub {
+      font-size: 13px;
+      font-weight: 600;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 28px;
+    }
+    .hero-desc {
+      max-width: 640px;
+      margin: 0 auto 36px;
+      color: #6A5A30;
+      font-size: 15px;
+      line-height: 1.75;
+    }
+    .hero-pillars {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .pillar {
+      background: rgba(196,149,42,.08);
+      border: 1px solid #E0CFA0;
+      border-radius: 8px;
+      padding: 8px 16px;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .04em;
+      color: #5A4A20;
+    }
+    .pillar span { color: var(--gold); margin-right: 6px; }
+
+    /* ── DISCOUNT BANNER ──────────────────────────────────────── */
+    .discount-section {
+      background: linear-gradient(135deg, #FBF7EC 0%, #F5EDD4 100%);
+      border-bottom: 1px solid rgba(196,149,42,.3);
+      padding: 40px;
+    }
+    .discount-inner {
+      max-width: 900px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      gap: 32px;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+    .discount-left {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .discount-emoji { font-size: 40px; }
+    .discount-headline {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(22px, 4vw, 32px);
+      color: #1A1500;
+      letter-spacing: .04em;
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+    .discount-headline span { color: var(--gold2); }
+    .discount-sub { font-size: 13px; color: #7A6030; }
+    .discount-code-box {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .discount-code {
+      background: rgba(196,149,42,.12);
+      border: 2px dashed rgba(196,149,42,.5);
+      border-radius: 10px;
+      padding: 14px 28px;
+      text-align: center;
+    }
+    .code-label {
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+    .code-value {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 36px;
+      letter-spacing: .12em;
+      color: var(--gold2);
+      line-height: 1;
+    }
+    .code-off {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-top: 2px;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+    }
+    .discount-shop-btn {
+      display: inline-block;
+      background: linear-gradient(135deg, var(--gold) 0%, var(--gold3) 100%);
+      color: #080808;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .06em;
+      text-transform: uppercase;
+      padding: 14px 28px;
+      border-radius: 8px;
+      transition: opacity .2s;
+      white-space: nowrap;
+    }
+    .discount-shop-btn:hover { opacity: .85; text-decoration: none; color: #080808; }
+
+    /* ── LAYOUT ───────────────────────────────────────────────── */
+    .wrap { max-width: 900px; margin: 0 auto; padding: 0 28px; }
+
+    /* ── SECTION HEADER ──────────────────────────────────────── */
+    .sec-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+    .sec-icon { font-size: 28px; line-height: 1; flex-shrink: 0; }
+    .sec-title {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: clamp(22px, 3.5vw, 32px);
+      letter-spacing: .04em;
+      color: #1A1500;
+    }
+    .sec-title span { color: var(--gold2); }
+    .sec-sub {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    section { padding: 56px 0; border-bottom: 1px solid var(--border); }
+    section:last-of-type { border-bottom: none; }
+
+    /* ── ESSENTIALS GRID ─────────────────────────────────────── */
+    .essentials-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+      gap: 12px;
+    }
+    .ess-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 18px 16px;
+      transition: border-color .2s, transform .2s;
+    }
+    .ess-card:hover { border-color: rgba(196,149,42,.45); transform: translateY(-2px); box-shadow: 0 4px 20px rgba(196,149,42,.12); }
+    .ess-icon { font-size: 22px; margin-bottom: 10px; }
+    .ess-name { font-size: 13px; font-weight: 700; color: #1A1500; margin-bottom: 4px; line-height: 1.3; }
+    .ess-benefit { font-size: 11px; color: var(--muted); line-height: 1.5; }
+    .ess-link {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: .05em;
+      text-transform: uppercase;
+    }
+    .ess-badge {
+      display: inline-block;
+      background: rgba(196,149,42,.15);
+      color: var(--gold2);
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+
+    /* ── ROUTINE BLOCKS ──────────────────────────────────────── */
+    .routine-block {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 16px;
+    }
+    .routine-block:last-child { margin-bottom: 0; }
+    .block-label {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 20px;
+    }
+    .block-label-text {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+    .block-label-time {
+      font-size: 11px;
+      color: var(--muted);
+      margin-left: auto;
+      font-weight: 600;
+    }
+    .supp-row {
+      display: flex;
+      gap: 14px;
+      padding: 14px 0;
+      border-bottom: 1px solid rgba(196,149,42,.06);
+      align-items: flex-start;
+    }
+    .supp-row:last-child { border-bottom: none; padding-bottom: 0; }
+    .supp-dot {
+      width: 8px; height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      flex-shrink: 0;
+      margin-top: 7px;
+    }
+    .supp-name { font-size: 14px; font-weight: 700; color: #1A1500; margin-bottom: 3px; }
+    .supp-desc { font-size: 13px; color: #6A5A30; line-height: 1.5; }
+    .supp-link {
+      margin-left: auto;
+      flex-shrink: 0;
+      font-size: 11px;
+      font-weight: 800;
+      color: var(--gold);
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border: 1px solid rgba(196,149,42,.25);
+      border-radius: 6px;
+      white-space: nowrap;
+      align-self: center;
+      transition: background .2s;
+    }
+    .supp-link:hover { background: rgba(196,149,42,.12); text-decoration: none; }
+    .lifestyle-row {
+      display: flex;
+      gap: 10px;
+      align-items: flex-start;
+      padding: 8px 0;
+    }
+    .lifestyle-icon { font-size: 18px; flex-shrink: 0; }
+    .lifestyle-text { font-size: 13px; color: #6A5A30; line-height: 1.5; }
+    .lifestyle-text strong { color: #1A1500; }
+
+    /* ── QUOTE BANNER ────────────────────────────────────────── */
+    .quote-banner {
+      background: linear-gradient(135deg, rgba(196,149,42,.10), rgba(196,149,42,.03));
+      border: 1px solid rgba(196,149,42,.18);
+      border-left: 3px solid var(--gold);
+      border-radius: 12px;
+      padding: 22px 28px;
+      margin: 28px 0;
+    }
+    .quote-banner p { font-size: 15px; font-style: italic; color: #6A5A30; line-height: 1.7; }
+    .quote-banner strong { color: var(--gold2); font-style: normal; }
+
+    /* ── WEEK TABLE ──────────────────────────────────────────── */
+    .week-table { width: 100%; border-collapse: collapse; }
+    .week-table th {
+      background: rgba(196,149,42,.07);
+      color: var(--gold);
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid rgba(196,149,42,.18);
+    }
+    .week-table td {
+      padding: 12px 16px;
+      font-size: 13px;
+      color: #6A5A30;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    .week-table tr:last-child td { border-bottom: none; }
+    .week-table td:first-child { color: #1A1500; font-weight: 700; }
+    .week-table tr:hover td { background: rgba(196,149,42,.02); }
+
+    /* ── PRODUCT TABLE ───────────────────────────────────────── */
+    .prod-table { width: 100%; border-collapse: collapse; }
+    .prod-table th {
+      background: var(--card);
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      padding: 12px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    .prod-table td {
+      padding: 14px 16px;
+      font-size: 13px;
+      color: #6A5A30;
+      border-bottom: 1px solid rgba(196,149,42,.05);
+      vertical-align: middle;
+    }
+    .prod-table tr:last-child td { border-bottom: none; }
+    .prod-table .pname { color: #1A1500; font-weight: 700; }
+    .prod-table .ptag {
+      display: inline-block;
+      background: rgba(196,149,42,.12);
+      color: var(--gold2);
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 4px;
+      margin-left: 6px;
+    }
+
+    /* ── CREDO ───────────────────────────────────────────────── */
+    .credo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+      gap: 12px;
+    }
+    .credo-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 18px;
+    }
+    .credo-check { font-size: 18px; margin-bottom: 10px; }
+    .credo-title { font-size: 13px; font-weight: 800; color: #1A1500; margin-bottom: 6px; }
+    .credo-text { font-size: 12px; color: var(--muted); line-height: 1.5; }
+
+    /* ── INJURY BOX ──────────────────────────────────────────── */
+    .injury-phase {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 24px 28px;
+      margin-bottom: 14px;
+    }
+    .injury-phase-title {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 14px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    /* ── NEU TAG ─────────────────────────────────────────────── */
+    .new-tag {
+      display: inline-block;
+      background: rgba(196,149,42,.15);
+      color: var(--gold2);
+      font-size: 9px;
+      font-weight: 800;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      padding: 2px 7px;
+      border-radius: 4px;
+      margin-left: 5px;
+      vertical-align: middle;
+    }
+
+    /* ── FOOTER ──────────────────────────────────────────────── */
+    .footer {
+      background: #F0E8D0;
+      border-top: 1px solid #E0D0A8;
+      padding: 52px 28px 36px;
+      text-align: center;
+    }
+    .footer-sponsored {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .22em;
+      text-transform: uppercase;
+      color: #9A8040;
+      margin-bottom: 22px;
+    }
+    .footer-logos {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+    .footer-logo-divider {
+      width: 1px; height: 28px;
+      background: #E0D0A8;
+    }
+    .footer-name {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 26px;
+      letter-spacing: .06em;
+      color: #1A1500;
+      margin-bottom: 6px;
+    }
+    .footer-name span { color: var(--gold2); }
+    .footer-site {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--gold);
+      margin-bottom: 18px;
+    }
+    .footer-disclaimer {
+      max-width: 640px;
+      margin: 18px auto 0;
+      font-size: 11px;
+      color: #B0A060;
+      line-height: 1.7;
+    }
+    .footer-divider {
+      width: 40px; height: 2px;
+      background: linear-gradient(90deg, var(--gold3), var(--gold2));
+      margin: 0 auto 18px;
+      border-radius: 2px;
+    }
+
+    /* ── PDF / PRINT ─────────────────────────────────────────── */
+    @media print {
+      .sponsor-bar, .pdf-btn, .discount-shop-btn { display: none !important; }
+      body { background: #fff; color: #111; font-size: 12px; }
+      .hero { background: #faf8f0 !important; }
+      .routine-block, .ess-card, .credo-card, .injury-phase {
+        background: #fafaf8 !important;
+        border-color: #ddd !important;
+      }
+      .hero h1, .sec-title, .footer-name { color: #111 !important; }
+      .hero h1 span, .sec-title span, .footer-name span { color: #8A6010 !important; }
+      .supp-desc, .lifestyle-text, .credo-text, .hero-desc { color: #444 !important; }
+      .supp-name, .pname { color: #111 !important; }
+      .block-label-text, .injury-phase-title { color: #8A6010 !important; }
+      .discount-section { background: #fdf8e8 !important; border-color: #ddc060 !important; }
+      .code-value, .discount-headline span { color: #7A5010 !important; }
+      .footer { background: #f8f4e8 !important; }
+      a { color: #8A6010 !important; }
+      .week-table th, .prod-table th { background: #f0ead8 !important; color: #6A4A10 !important; }
+      section { page-break-inside: avoid; }
+    }
+
+    @media (max-width: 600px) {
+      .hero { padding: 48px 20px 40px; }
+      .wrap { padding: 0 16px; }
+      .routine-block { padding: 20px; }
+      .supp-link { display: none; }
+      .sponsor-bar { padding: 10px 16px; }
+      .discount-section { padding: 28px 20px; }
+      .discount-inner { flex-direction: column; align-items: flex-start; gap: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ══════════════ SPONSOR BAR ═══════════════════════════════════════════ -->
+<div class="sponsor-bar">
+  <div class="sponsor-logos">
+
+    <!-- ── PURE SUPPLEMENTS LOGO ─── -->
+    <!-- ARCHIVO: guarda el logo como "pure-supplements-logo.png" en la misma carpeta que este HTML -->
+    <div>
+      <div class="sponsor-label">Sponsored by</div>
+      <img src="pure-supplements-logo.png" alt="Pure Supplements"
+           style="height:44px;width:auto;object-fit:contain;display:block;"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+      <span style="display:none;font-family:'Bebas Neue',sans-serif;font-size:16px;letter-spacing:.1em;color:#C4952A;">PURE SUPPLEMENTS</span>
+    </div>
+
+    <div class="logo-divider"></div>
+
+    <!-- ── PURE ATHLETES LOGO ─── -->
+    <!-- ARCHIVO: guarda el logo como "pure-athletes-logo.png" en la misma carpeta que este HTML -->
+    <div>
+      <div class="sponsor-label">Partner</div>
+      <img src="pure-athletes-logo.png" alt="Pure Athletes"
+           style="height:44px;width:auto;object-fit:contain;display:block;"
+           onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+      <span style="display:none;font-family:'Bebas Neue',sans-serif;font-size:16px;letter-spacing:.1em;color:#DDDDDD;">PURE <span style="color:#C8102E;">ATHLETES</span></span>
+    </div>
+
+  </div>
+
+  <button class="pdf-btn" onclick="window.print()">⬇ Als PDF speichern</button>
+</div>
+
+<!-- ═══════════════════════════════ HERO ═════════════════════════════════ -->
+<div class="hero">
+  <div class="hero-tag">⚽ High Performance Football · 2026</div>
+  <h1>Meine Performance,<br><span>Regenerations-</span> & Gesundheitsroutine</h1>
+  <p class="hero-sub">Juan David Posada · Profifußballer · Sponsored by Pure Supplements &amp; Pure Athletes</p>
+  <p class="hero-desc">
+    Moderner Fußball verlangt mehr als Training. Explosivkraft, Regeneration, Fokus,
+    Schlafqualität, Verletzungsprävention und anhaltende Energie sind das, was Elite-Spieler
+    von allen anderen unterscheidet. Dies ist mein persönliches Protokoll — aufgebaut auf
+    Wissenschaft, Natur und ganzheitlicher Gesundheit.
+  </p>
+  <div class="hero-pillars">
+    <div class="pillar"><span>⚡</span>Explosivkraft</div>
+    <div class="pillar"><span>🔄</span>Muskelregeneration</div>
+    <div class="pillar"><span>🦴</span>Gelenk- &amp; Sehnengesundheit</div>
+    <div class="pillar"><span>🛡️</span>Immunsystem</div>
+    <div class="pillar"><span>🧠</span>Fokus &amp; Klarheit</div>
+    <div class="pillar"><span>😴</span>Schlafqualität</div>
+    <div class="pillar"><span>🔥</span>Entzündungsregulation</div>
+    <div class="pillar"><span>🌿</span>Darmgesundheit</div>
+  </div>
+</div>
+
+<!-- ══════════════════════════ RABATTCODE ════════════════════════════════ -->
+<div class="discount-section">
+  <div class="discount-inner">
+    <div class="discount-left">
+      <div class="discount-emoji">🎁</div>
+      <div>
+        <div class="discount-headline">Exklusiver <span>Rabatt</span> von Juan David</div>
+        <div class="discount-sub">Spare 10% auf deinen gesamten Einkauf bei Pure Supplements — Code an der Kasse eingeben</div>
+      </div>
+    </div>
+    <div class="discount-code-box">
+      <div class="discount-code">
+        <div class="code-label">Rabattcode</div>
+        <div class="code-value">POSADA05</div>
+        <div class="code-off">10% Rabatt · puresupplements.eu</div>
+      </div>
+      <a class="discount-shop-btn" href="https://www.puresupplements.eu" target="_blank">
+        Jetzt einkaufen →
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ══════════════════════════ ESSENTIALS ════════════════════════════════ -->
+<section>
+  <div class="wrap">
+    <div class="sec-header">
+      <div class="sec-icon">⚡</div>
+      <div>
+        <div class="sec-title">Meine <span>Essentials</span> als Fußballer</div>
+        <div class="sec-sub">Das Unverzichtbare · Jeden einzelnen Tag</div>
+      </div>
+    </div>
+    <div class="essentials-grid">
+      <div class="ess-card">
+        <div class="ess-icon">🐟</div>
+        <div class="ess-name">Omega 3 Algenöl</div>
+        <div class="ess-benefit">Gelenke, Gehirn, Entzündungsregulation</div>
+        <a class="ess-link" href="https://www.puresupplements.eu/products/omega-3-algenol-dha-epa-100ml" target="_blank">→ Im Shop</a>
+      </div>
+      <div class="ess-card">
+        <div class="ess-icon">☀️</div>
+        <div class="ess-name">Vitamin D3 + K2</div>
+        <div class="ess-benefit">Muskeln, Immunabwehr, Knochendichte</div>
+        <a class="ess-link" href="https://www.puresupplements.eu/products/premium-vitamin-d3k2-all-trans-mk7-tropfen-vegan-30ml-hoch-bioverfugbar-mit-1000-tropfen" target="_blank">→ Im Shop</a>
+      </div>
+      <div class="ess-card">
+        <div class="ess-icon">🔋</div>
+        <div class="ess-name">Marine Magnesium</div>
+        <div class="ess-benefit">Muskelentspannung, Schlaf, Krampfprävention</div>
+        <a class="ess-link" href="https://www.puresupplements.eu/products/premium-marine-magnesium-aus-meerwasserquelle-mit-mct-ol-mct-pulver" target="_blank">→ Im Shop</a>
+      </div>
+      <div class="ess-card">
+        <div class="ess-icon">🔬</div>
+        <div class="ess-name">MAP 8 Aminosäuren</div>
+        <div class="ess-benefit">Muskelregeneration, Sehnen, Kollagenaufbau</div>
+        <a class="ess-link" href="https://www.puresupplements.eu/products/premium-aminosauren-komplex-8-essenzielle-aminosauren-aus-pflanzlicher-fermentation" target="_blank">→ Im Shop</a>
+      </div>
+      <div class="ess-card">
+        <div class="ess-icon">💪</div>
+        <div class="ess-name">Hercules Bio Protein</div>
+        <div class="ess-benefit">Muskelaufbau, vegan, 63% Protein</div>
+        <a class="ess-link" href="https://www.puresupplements.eu/products/premium-bio-proteinpulver" target="_blank">→ Im Shop</a>
+      </div>
+      <div class="ess-card">
+        <div class="ess-icon">🌿</div>
+        <div class="ess-name">Schwarzkümmelöl</div>
+        <div class="ess-benefit">Immunsystem, natürliche Entzündungshemmung</div>
+        <a class="ess-link" href="https://www.puresupplements.eu/products/premium-bio-schwarzkummelol-naturtrub-aus-spitzenanbau-agypten-intensiv-ungefiltert-direkt-kaltgepresst-spitzenqualitat-extra-hoher-thymochinon-gehalt-850-special-edition-100ml" target="_blank">→ Im Shop</a>
+      </div>
+      <div class="ess-card">
+        <div class="ess-icon">⚡</div>
+        <div class="ess-name">Vitamin B Komplex</div>
+        <div class="ess-benefit">Energieproduktion, Nervensystem</div>
+        <a class="ess-link" href="https://www.puresupplements.eu/products/vitamin-b-komplex-aus-100-quinoasprossen-mit-mct-pulver-patentiertes-keimungsverfahren" target="_blank">→ Im Shop</a>
+      </div>
+      <div class="ess-card">
+        <div class="ess-icon">🧲</div>
+        <div class="ess-name">Zink aus Guavenblatt</div>
+        <div class="ess-benefit">Immunabwehr, Hormonbalance</div>
+        <a class="ess-link" href="https://www.puresupplements.eu/products/premium-zink-aus-guavenblatterextrakt" target="_blank">→ Im Shop</a>
+      </div>
+      <div class="ess-card">
+        <div class="ess-icon">🛡️</div>
+        <div class="ess-name">Vitamin C · Acerola</div>
+        <div class="ess-benefit">Kollagensynthese, Immununterstützung</div>
+        <a class="ess-link" href="https://www.puresupplements.eu/products/premium-bio-acerola-kirsche-vitamin-c-hochdosiert-17" target="_blank">→ Im Shop</a>
+      </div>
+      <div class="ess-card">
+        <div class="ess-icon">🌊</div>
+        <div class="ess-name">Astaxanthin Premium</div>
+        <div class="ess-benefit">Zellschutz, oxidativer Stress</div>
+        <a class="ess-link" href="https://www.puresupplements.eu/products/premium-astaxanthin-mit-olivenblattpulver-und-vitamin-e-aus-pflanzlicher-quelle" target="_blank">→ Im Shop</a>
+      </div>
+      <div class="ess-card">
+        <div class="ess-icon">🍵</div>
+        <div class="ess-name">Matcha Kagoshima</div>
+        <div class="ess-benefit">Natürlicher Fokus, ruhige Energie, L-Theanin</div>
+        <a class="ess-link" href="https://www.puresupplements.eu/products/matcha-bio-japan-original-region-kagoshima-first-halving-bio-super-food-pulver" target="_blank">→ Im Shop</a>
+      </div>
+      <div class="ess-card">
+        <div class="ess-badge">NEU</div>
+        <div class="ess-icon">🥥</div>
+        <div class="ess-name">Kokoswasser</div>
+        <div class="ess-benefit">Natürliche Elektrolyte, Kalium, Hydration</div>
+        <a class="ess-link" href="https://www.puresupplements.eu/products/kokoswasser" target="_blank">→ Im Shop</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ MORGENROUTINE ═════════════════════════════ -->
+<section>
+  <div class="wrap">
+    <div class="sec-header">
+      <div class="sec-icon">🌅</div>
+      <div>
+        <div class="sec-title"><span>Morgen</span>routine</div>
+        <div class="sec-sub">Energie · Fokus · Immunsystem</div>
+      </div>
+    </div>
+
+    <div class="routine-block">
+      <div class="block-label">
+        <span class="block-label-text">Direkt nach dem Aufwachen</span>
+        <span class="block-label-time">6:00 – 7:00 Uhr</span>
+      </div>
+      <div class="lifestyle-row">
+        <div class="lifestyle-icon">💧</div>
+        <div class="lifestyle-text"><strong>Großes Glas Wasser (400–500 ml)</strong> — sofort hydrieren, bevor sonst irgendetwas</div>
+      </div>
+      <div class="lifestyle-row">
+        <div class="lifestyle-icon">☀️</div>
+        <div class="lifestyle-text"><strong>5–10 Min direktes Sonnenlicht</strong> — setzt Melatonin zurück, aktiviert Vitamin D, reguliert den zirkadianen Rhythmus</div>
+      </div>
+      <div class="lifestyle-row">
+        <div class="lifestyle-icon">🌬️</div>
+        <div class="lifestyle-text"><strong>Nasenatmung &amp; leichte Mobilität</strong> — 5 Min Box-Breathing + 10 Min Hüft-, Wirbelsäulen- und Schulteraktivierung</div>
+      </div>
+      <div class="lifestyle-row">
+        <div class="lifestyle-icon">🥥</div>
+        <div class="lifestyle-text">
+          <strong>Kokoswasser <span class="new-tag">NEU</span></strong>
+          — Natürliche Elektrolyte (Kalium, Natrium, Magnesium) für sanfte Rehydrierung nach der nächtlichen Fastenphase.
+          <a href="https://www.puresupplements.eu/products/kokoswasser" target="_blank">Jetzt im Shop ↗</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="routine-block">
+      <div class="block-label">
+        <span class="block-label-text">Zum Frühstück</span>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">Omega 3 Algenöl – Zitrone</div>
+          <div class="supp-desc">Pflanzliches DHA/EPA direkt aus Mikroalgen. Stärkt Zellmembranen, unterstützt die Hirnfunktion, reduziert systemische Entzündungen. Unverzichtbar für Gelenkschutz und kardiovaskuläre Effizienz.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/omega-3-algenol-dha-epa-100ml" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">Vitamin D3K2 MK-7 · VEGAN</div>
+          <div class="supp-desc">Aus Baumflechten. Unterstützt die Kalziumverwertung, Muskelkontraktion, Immunabwehr und Knochendichte. K2 aus Natto leitet Kalzium in die Knochen — nicht in die Gefäße. In intensiven Wettkampfphasen nicht verhandelbar.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/premium-vitamin-d3k2-all-trans-mk7-tropfen-vegan-30ml-hoch-bioverfugbar-mit-1000-tropfen" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">Vitamin B Komplex · aus Quinoasprossen</div>
+          <div class="supp-desc">Alle B-Vitamine (B1–B12) für zelluläre Energieproduktion (ATP), Nervenfunktion und mentale Resilienz unter Belastung. Die unterschätzte Energiequelle für Athleten.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/vitamin-b-komplex-aus-100-quinoasprossen-mit-mct-pulver-patentiertes-keimungsverfahren" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">Bio Matcha Kagoshima · Ceremonial Grade</div>
+          <div class="supp-desc">L-Theanin + Koffein im idealen Verhältnis. Ruhige, fokussierte Wachheit — kein Angstspike. Perfekt vor Videosessions, Schule oder mentaler Spielvorbereitung.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/matcha-bio-japan-original-region-kagoshima-first-halving-bio-super-food-pulver" target="_blank">Shop →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ PRE-TRAINING ══════════════════════════════ -->
+<section>
+  <div class="wrap">
+    <div class="sec-header">
+      <div class="sec-icon">🏋️</div>
+      <div>
+        <div class="sec-title">Pre-<span>Training</span> Protokoll</div>
+        <div class="sec-sub">Explosivkraft · Performance · Verletzungsprävention</div>
+      </div>
+    </div>
+
+    <div class="quote-banner">
+      <p>Jede Topperformance beginnt <strong>60–90 Minuten vor</strong> dem Betreten des Platzes. Was du in diesem Zeitfenster in deinen Körper gibst, bestimmt, wie schnell, scharf und sicher du spielst.</p>
+    </div>
+
+    <div class="routine-block">
+      <div class="block-label">
+        <span class="block-label-text">60–90 Min vor Training oder Spiel</span>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">Hercules Bio Protein · Vanille</div>
+          <div class="supp-desc">63% Protein, vegan, aus Bio-Quellen. Pre-Workout-Protein stimuliert die Muskelproteinsynthese während der Einheit und verhindert Katabolismus. Unverzichtbar in Doppelbelastungswochen.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/premium-bio-proteinpulver" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">MAP 8 Essentielle Aminosäuren</div>
+          <div class="supp-desc">8 essentielle Aminosäuren aus pflanzlicher Fermentation. Höchste Bioverfügbarkeit, null Verdauungsbelastung. Schützt Muskelgewebe, beschleunigt die Regeneration — und liefert die Bausteine für Kollagen, Sehnen und Bänder.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/premium-aminosauren-komplex-8-essenzielle-aminosauren-aus-pflanzlicher-fermentation" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">Schwarzkümmelöl · Naturtrüb Intensiv</div>
+          <div class="supp-desc">850 Thymochinon, naturtrüb &amp; kaltgepresst aus Ägypten. Natürlicher Entzündungshemmer, Immunbooster, antioxidativer Schutzschild. Besonders wertvoll in intensiven Trainingsphasen und auf Reisen.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/premium-bio-schwarzkummelol-naturtrub-aus-spitzenanbau-agypten-intensiv-ungefiltert-direkt-kaltgepresst-spitzenqualitat-extra-hoher-thymochinon-gehalt-850-special-edition-100ml" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">Kokoswasser <span class="new-tag">NEU</span></div>
+          <div class="supp-desc">Natürliche Pre-Workout-Hydration: Kalium, Natrium, Magnesium — ohne künstliche Zusätze. Optimiert Muskelkontraktion, beugt Krämpfen vor. Die natürliche Alternative zu synthetischen Sportgetränken.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/kokoswasser" target="_blank">Shop →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ SAISONPROTOKOLL ═══════════════════════════ -->
+<section>
+  <div class="wrap">
+    <div class="sec-header">
+      <div class="sec-icon">⚽</div>
+      <div>
+        <div class="sec-title">Saison-<span>Tagesprotokoll</span></div>
+        <div class="sec-sub">Gelenkgesundheit · Entzündung · Strukturelle Integrität</div>
+      </div>
+    </div>
+    <div class="routine-block">
+      <div class="block-label">
+        <span class="block-label-text">Täglich während der Saison</span>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">MAP 8 Aminosäuren · Kollagen-Protokoll</div>
+          <div class="supp-desc">Das Rohmaterial für die Kollagensynthese — Glycin, Prolin, Lysin. Kombiniert mit Vitamin C am Abend für maximale Gelenk- und Sehnenreparatur über Nacht. Knie, Sprunggelenke, Hüften: die Hochrisikostrukturen jedes Fußballers.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/premium-aminosauren-komplex-8-essenzielle-aminosauren-aus-pflanzlicher-fermentation" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">Bio Curcuma Komplex Flame · 95% Curcuminoide</div>
+          <div class="supp-desc">Organischer Kurkuma-Extrakt + Schwarzer Pfeffer (Piperin) für maximale Bioverfügbarkeit. Einer der wirksamsten natürlichen Entzündungshemmer. Schützt Gelenke vor chronischer Entzündung — dem unsichtbaren Performance-Killer.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/bio-curcuma-extrakt-und-bio-curcuma-pulver-mit-bio-schwarzer-pfeffer-extrakt" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">Marine Magnesium · aus Meerwasser</div>
+          <div class="supp-desc">300+ enzymatische Reaktionen. Entspannt Muskeln nach dem Training, beugt Krämpfen vor, reguliert Kortisol, unterstützt die Energieproduktion. Athleten verlieren Magnesium durch Schweiß — tägliche Supplementierung ist fast immer notwendig.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/premium-marine-magnesium-aus-meerwasserquelle-mit-mct-ol-mct-pulver" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">Bio Acerola Vitamin C · XL 240 Kapseln</div>
+          <div class="supp-desc">Hochdosiertes Vitamin C aus biologischer Acerola-Kirsche. Stärkt Immunzellen, beschleunigt die Gewebereparatur und ist der essenzielle Co-Faktor der Kollagensynthese. Kritisch bei intensiven Spielplänen.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/premium-bio-acerola-kirsche-vitamin-c-hochdosiert-17" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">Astaxanthin Premium · AstaReal®</div>
+          <div class="supp-desc">AstaReal® EU-Astaxanthin mit Olivenblattextrakt. Eines der stärksten natürlichen Antioxidantien der Wissenschaft. Schützt Muskelzellen vor oxidativen Schäden, reduziert Muskelkater und unterstützt die kardiovaskuläre Gesundheit. 100% pflanzlich.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/premium-astaxanthin-mit-olivenblattpulver-und-vitamin-e-aus-pflanzlicher-quelle" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">Zink aus Guavenblatt + Bio Camu Camu</div>
+          <div class="supp-desc">Pflanzliches Zink mit natürlichem Vitamin C. Immunfunktion, Testosteronunterstützung, Wundheilung, Gewebereparatur. Fußballer verlieren Zink durch Schweiß — regelmäßige Supplementierung hält Immunität und Hormonbalance stabil.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/premium-zink-aus-guavenblatterextrakt" target="_blank">Shop →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ VERLETZUNGSPROTOKOLL ══════════════════════ -->
+<section>
+  <div class="wrap">
+    <div class="sec-header">
+      <div class="sec-icon">🏥</div>
+      <div>
+        <div class="sec-title">Verletzungs<span>protokoll</span></div>
+        <div class="sec-sub">Akuterholung · Rehabilitation · Return to Play</div>
+      </div>
+    </div>
+
+    <div class="injury-phase">
+      <div class="injury-phase-title">Phase 1 · Akut (0–72h nach Verletzung)</div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div><div class="supp-name">RICE-Protokoll</div><div class="supp-desc">Ruhe · Eis · Kompression · Elevation — sofortige Priorität</div></div>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div><div class="supp-name">Schwarzkümmelöl · 2× täglich</div><div class="supp-desc">Natürliche Entzündungshemmung, Immununterstützung. Doppelte Dosis in der Akutphase.</div></div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/premium-bio-schwarzkummelol-naturtrub-aus-spitzenanbau-agypten-intensiv-ungefiltert-direkt-kaltgepresst-spitzenqualitat-extra-hoher-thymochinon-gehalt-850-special-edition-100ml" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div><div class="supp-name">Vitamin C · hochdosiert</div><div class="supp-desc">Beschleunigt Gewebereparatur und Kollagenbildung im Verletzungsbereich.</div></div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/premium-bio-acerola-kirsche-vitamin-c-hochdosiert-17" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row" style="border-bottom:none;">
+        <div class="supp-dot"></div>
+        <div><div class="supp-name">Astaxanthin · antioxidativer Schutz</div><div class="supp-desc">Kontrolliert übermäßige oxidative Entzündung ohne den Heilungsprozess zu unterdrücken.</div></div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/premium-astaxanthin-mit-olivenblattpulver-und-vitamin-e-aus-pflanzlicher-quelle" target="_blank">Shop →</a>
+      </div>
+    </div>
+
+    <div class="injury-phase">
+      <div class="injury-phase-title">Phase 2 · Rehabilitation &amp; Return to Play</div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div><div class="supp-name">MAP 8 Aminosäuren · 2× täglich</div><div class="supp-desc">Verhindert Muskelatrophie, baut Sehnen- und Bänderkollagen wieder auf. Der Eckpfeiler der Reha-Supplementierung.</div></div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/premium-aminosauren-komplex-8-essenzielle-aminosauren-aus-pflanzlicher-fermentation" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div><div class="supp-name">Bio Curcuma Komplex · entzündungshemmend</div><div class="supp-desc">Anhaltende Gelenkentzündungsregulation während der gesamten Reha-Phase.</div></div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/bio-curcuma-extrakt-und-bio-curcuma-pulver-mit-bio-schwarzer-pfeffer-extrakt" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div><div class="supp-name">Hercules Bio Protein</div><div class="supp-desc">Erhöhter Proteinbedarf bei der Geweberegenerierung. Anabolismus aufrechterhalten auch bei reduziertem Training.</div></div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/premium-bio-proteinpulver" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row" style="border-bottom:none;">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">Kokoswasser <span class="new-tag">NEU</span></div>
+          <div class="supp-desc">Hydration und Elektrolytbalance auch in Ruhephasen aufrechterhalten. Natürlich und ohne Zusatzstoffe.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/kokoswasser" target="_blank">Shop →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ ABEND-REGENERATION ════════════════════════ -->
+<section>
+  <div class="wrap">
+    <div class="sec-header">
+      <div class="sec-icon">🌙</div>
+      <div>
+        <div class="sec-title">Abend-<span>Regeneration</span>sroutine</div>
+        <div class="sec-sub">Schlaf · Nächtliche Reparatur · Muskelentspannung</div>
+      </div>
+    </div>
+
+    <div class="quote-banner">
+      <p><strong>Regeneration ist kein Bonus.</strong> Regeneration ist Teil der Performance. Die Nacht ist der Moment, in dem dein Körper jede Faser wieder aufbaut, die du tagsüber belastet hast.</p>
+    </div>
+
+    <div class="routine-block">
+      <div class="block-label">
+        <span class="block-label-text">Abendliche Supplemente</span>
+        <span class="block-label-time">Ab 19:00 Uhr</span>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">MAP 8 Aminosäuren + Vitamin C · Kollagen-Synergie</div>
+          <div class="supp-desc">Gemeinsam am Abend eingenommen, versorgen sie das Hauptfenster der körpereigenen Kollagensynthese — abgestimmt auf den nächtlichen Wachstumshormon-Anstieg. Baut Knorpel, Sehnen und Bänder im Schlaf wieder auf.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/premium-aminosauren-komplex-8-essenzielle-aminosauren-aus-pflanzlicher-fermentation" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">Marine Magnesium · 30–60 Min vor dem Schlafen</div>
+          <div class="supp-desc">Entspannt Muskeln, beruhigt das Nervensystem, fördert Tiefschlaf und verkürzt die Einschlafzeit. Das direkteste Werkzeug für Schlafqualität in diesem Stack.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/premium-marine-magnesium-aus-meerwasserquelle-mit-mct-ol-mct-pulver" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">Kokoswasser <span class="new-tag">NEU</span></div>
+          <div class="supp-desc">Leichte Abendhydrierung mit natürlichem Kalium. Gleicht die Elektrolytverluste des Tages aus, entspannt Muskelgewebe und erleichtert den Übergang in erholsamen Schlaf. Kein Zucker, keine Zusatzstoffe.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/kokoswasser" target="_blank">Shop →</a>
+      </div>
+      <div class="supp-row" style="border-bottom:none;">
+        <div class="supp-dot"></div>
+        <div>
+          <div class="supp-name">Day &amp; Night Komplex · Melatonin + Kräuter <span style="color:var(--muted);font-size:11px;font-weight:500;">(optional)</span></div>
+          <div class="supp-desc">100% pflanzliche Kräuterextrakte + 1mg Melatonin + Magnesium. Für Nächte mit gestörtem Schlafrhythmus — Auswärtsspiele, Zeitzonenwechsel, Adrenalin nach dem Spiel.</div>
+        </div>
+        <a class="supp-link" href="https://www.puresupplements.eu/products/day-night-innerbalance-100-aus-pflanzen-mit-krauter-melatonin-magnesium-60-kapseln" target="_blank">Shop →</a>
+      </div>
+    </div>
+
+    <div class="routine-block">
+      <div class="block-label">
+        <span class="block-label-text">Schlafritual · 90 Min vor dem Zubettgehen</span>
+      </div>
+      <div class="lifestyle-row"><div class="lifestyle-icon">📵</div><div class="lifestyle-text"><strong>Keine Bildschirme</strong> — Blaulicht unterdrückt die Melatoninproduktion</div></div>
+      <div class="lifestyle-row"><div class="lifestyle-icon">🧘</div><div class="lifestyle-text"><strong>10 Min sanftes Dehnen</strong> — Hüften, Oberschenkel, Waden, Ischiasnerv</div></div>
+      <div class="lifestyle-row"><div class="lifestyle-icon">🌡️</div><div class="lifestyle-text"><strong>Raumtemperatur 17–19 °C</strong> — optimal für tiefe Schlafzyklen</div></div>
+      <div class="lifestyle-row"><div class="lifestyle-icon">📓</div><div class="lifestyle-text"><strong>Kurzes Journaling</strong> — was gut lief, was ich lerne, 3 Dinge, für die ich dankbar bin</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ WOCHENZYKLUS ══════════════════════════════ -->
+<section>
+  <div class="wrap">
+    <div class="sec-header">
+      <div class="sec-icon">📅</div>
+      <div>
+        <div class="sec-title">Wochen<span>zyklus</span></div>
+        <div class="sec-sub">Trainingsbelastungsplanung · Periodisierte Supplementierung</div>
+      </div>
+    </div>
+    <div class="routine-block" style="padding:0;overflow:hidden;">
+      <table class="week-table">
+        <thead>
+          <tr><th>Phase</th><th>Fokus</th><th>Maßnahmen</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Spieltag</td><td>Energie &amp; Höchstleistung</td><td>Viele Kohlenhydrate, Kokoswasser, MAP vor dem Spiel, leichte Fette</td></tr>
+          <tr><td>R+1 Post-Match</td><td>Akutregeneration</td><td>Protein, MAP, Magnesium, Omega 3, Astaxanthin</td></tr>
+          <tr><td>R+2 Ruhetag</td><td>Passive Regeneration</td><td>Sauna/Kaltbad (optional), alle Regenerationssupplemente, Curcuma</td></tr>
+          <tr><td>Trainingstage</td><td>Aufbau &amp; Prävention</td><td>Standardprotokoll, Schwerpunkt auf MAP + Vitamin D</td></tr>
+          <tr><td>Vor dem Spiel (−2 Tage)</td><td>Laden &amp; Schlafen</td><td>Kohlenhydrate erhöhen, Schlaf priorisieren, Day &amp; Night Komplex</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ PRODUKTÜBERSICHT ══════════════════════════ -->
+<section>
+  <div class="wrap">
+    <div class="sec-header">
+      <div class="sec-icon">🧃</div>
+      <div>
+        <div class="sec-title">Vollständige <span>Produktübersicht</span></div>
+        <div class="sec-sub">Alle Produkte · puresupplements.eu · Code POSADA05 = 10% Rabatt</div>
+      </div>
+    </div>
+    <div class="routine-block" style="padding:0;overflow:hidden;">
+      <table class="prod-table">
+        <thead>
+          <tr><th>#</th><th>Produkt</th><th>Wann</th><th>Link</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>01</td><td><span class="pname">Omega 3 Algenöl · Zitrone</span></td><td>Morgens</td><td><a href="https://www.puresupplements.eu/products/omega-3-algenol-dha-epa-100ml" target="_blank">→ Shop</a></td></tr>
+          <tr><td>02</td><td><span class="pname">Vitamin D3K2 MK-7 · VEGAN</span></td><td>Morgens</td><td><a href="https://www.puresupplements.eu/products/premium-vitamin-d3k2-all-trans-mk7-tropfen-vegan-30ml-hoch-bioverfugbar-mit-1000-tropfen" target="_blank">→ Shop</a></td></tr>
+          <tr><td>03</td><td><span class="pname">Marine Magnesium</span></td><td>Abends</td><td><a href="https://www.puresupplements.eu/products/premium-marine-magnesium-aus-meerwasserquelle-mit-mct-ol-mct-pulver" target="_blank">→ Shop</a></td></tr>
+          <tr><td>04</td><td><span class="pname">MAP 8 Essentielle Aminosäuren</span></td><td>Vor/nach Training + Abends</td><td><a href="https://www.puresupplements.eu/products/premium-aminosauren-komplex-8-essenzielle-aminosauren-aus-pflanzlicher-fermentation" target="_blank">→ Shop</a></td></tr>
+          <tr><td>05</td><td><span class="pname">Hercules Bio Protein · Vanille</span></td><td>Vor/nach Training</td><td><a href="https://www.puresupplements.eu/products/premium-bio-proteinpulver" target="_blank">→ Shop</a></td></tr>
+          <tr><td>06</td><td><span class="pname">Schwarzkümmelöl · Naturtrüb Intensiv</span></td><td>Vor Training / täglich</td><td><a href="https://www.puresupplements.eu/products/premium-bio-schwarzkummelol-naturtrub-aus-spitzenanbau-agypten-intensiv-ungefiltert-direkt-kaltgepresst-spitzenqualitat-extra-hoher-thymochinon-gehalt-850-special-edition-100ml" target="_blank">→ Shop</a></td></tr>
+          <tr><td>07</td><td><span class="pname">Vitamin B Komplex · Quinoasprossen</span></td><td>Morgens</td><td><a href="https://www.puresupplements.eu/products/vitamin-b-komplex-aus-100-quinoasprossen-mit-mct-pulver-patentiertes-keimungsverfahren" target="_blank">→ Shop</a></td></tr>
+          <tr><td>08</td><td><span class="pname">Bio Acerola Vitamin C · XL</span></td><td>Mit MAP (abends)</td><td><a href="https://www.puresupplements.eu/products/premium-bio-acerola-kirsche-vitamin-c-hochdosiert-17" target="_blank">→ Shop</a></td></tr>
+          <tr><td>09</td><td><span class="pname">Zink aus Guavenblatt</span></td><td>Abends</td><td><a href="https://www.puresupplements.eu/products/premium-zink-aus-guavenblatterextrakt" target="_blank">→ Shop</a></td></tr>
+          <tr><td>10</td><td><span class="pname">Astaxanthin Premium · AstaReal®</span></td><td>Mittags oder abends</td><td><a href="https://www.puresupplements.eu/products/premium-astaxanthin-mit-olivenblattpulver-und-vitamin-e-aus-pflanzlicher-quelle" target="_blank">→ Shop</a></td></tr>
+          <tr><td>11</td><td><span class="pname">Eisen aus Curryblatt</span></td><td>Bei Bedarf</td><td><a href="https://www.puresupplements.eu/products/premium-eisen-aus-curryblatt-mit-acerolaextrakt-eisen-vitamin-c-120-kapseln-vegan-100-pflanzlich-wasserextraktion" target="_blank">→ Shop</a></td></tr>
+          <tr><td>12</td><td><span class="pname">Bio Curcuma Komplex Flame</span></td><td>Täglich / Reha-Phase</td><td><a href="https://www.puresupplements.eu/products/bio-curcuma-extrakt-und-bio-curcuma-pulver-mit-bio-schwarzer-pfeffer-extrakt" target="_blank">→ Shop</a></td></tr>
+          <tr><td>13</td><td><span class="pname">Bio Matcha Kagoshima</span></td><td>Morgens</td><td><a href="https://www.puresupplements.eu/products/matcha-bio-japan-original-region-kagoshima-first-halving-bio-super-food-pulver" target="_blank">→ Shop</a></td></tr>
+          <tr><td>14</td><td><span class="pname">Day &amp; Night Komplex</span></td><td>Optional – vor dem Schlafen</td><td><a href="https://www.puresupplements.eu/products/day-night-innerbalance-100-aus-pflanzen-mit-krauter-melatonin-magnesium-60-kapseln" target="_blank">→ Shop</a></td></tr>
+          <tr><td>15</td><td><span class="pname">Kokoswasser <span class="ptag">NEU</span></span></td><td>Morgens · Vor Training · Abends</td><td><a href="https://www.puresupplements.eu/products/kokoswasser" target="_blank">→ Shop</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <!-- Inline discount reminder -->
+    <div style="margin-top:16px;background:rgba(196,149,42,.07);border:1px solid rgba(196,149,42,.2);border-radius:10px;padding:14px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
+      <span style="font-size:20px;">🎁</span>
+      <span style="font-size:12px;font-weight:800;color:#1A1500;">10% Rabatt auf alle Produkte</span>
+      <span style="font-size:12px;color:var(--muted);"> — Rabattcode </span>
+      <span style="font-size:15px;font-weight:900;color:var(--gold2);letter-spacing:.1em;font-family:'Bebas Neue',sans-serif;">POSADA05</span>
+      <span style="font-size:12px;color:var(--muted);"> bei puresupplements.eu</span>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ MEIN CREDO ════════════════════════════════ -->
+<section>
+  <div class="wrap">
+    <div class="sec-header">
+      <div class="sec-icon">🌿</div>
+      <div>
+        <div class="sec-title">Mein ganzheitliches <span>Credo</span></div>
+        <div class="sec-sub">Über Supplemente hinaus · Das vollständige Performance-Bild</div>
+      </div>
+    </div>
+    <div class="credo-grid">
+      <div class="credo-card"><div class="credo-check">✅</div><div class="credo-title">Ernährung zuerst</div><div class="credo-text">Das Fundament. Supplemente verstärken eine gute Ernährung — sie können sie nicht ersetzen.</div></div>
+      <div class="credo-card"><div class="credo-check">✅</div><div class="credo-title">Schlaf ist Nr. 1</div><div class="credo-text">8–9 Stunden sind das wirksamste Regenerationstool überhaupt. Nicht verhandelbar.</div></div>
+      <div class="credo-card"><div class="credo-check">✅</div><div class="credo-title">Mentale Klarheit</div><div class="credo-text">Kortisol runter, Fokus rauf. Meditation und Journaling sind Teil meines Trainings.</div></div>
+      <div class="credo-card"><div class="credo-check">✅</div><div class="credo-title">Täglich Sonnenlicht</div><div class="credo-text">Kostenloser Performance-Booster. Vitamin D, Stimmung, zirkadianer Rhythmus.</div></div>
+      <div class="credo-card"><div class="credo-check">✅</div><div class="credo-title">Darmgesundheit</div><div class="credo-text">Das zweite Gehirn. Wenn die Verdauung nicht stimmt, leidet alles andere.</div></div>
+      <div class="credo-card"><div class="credo-check">✅</div><div class="credo-title">Stressmanagement</div><div class="credo-text">Unkontrollierter Stress zerstört Performance und Gesundheit. Ich trainiere das wie einen Muskel.</div></div>
+      <div class="credo-card"><div class="credo-check">✅</div><div class="credo-title">Natürliche Regeneration</div><div class="credo-text">Sauna, Kältereize, Spaziergänge in der Natur, Atemübungen. Bewährt und kostenlos.</div></div>
+      <div class="credo-card"><div class="credo-check">✅</div><div class="credo-title">Menschliche Verbindung</div><div class="credo-text">Team, Familie, Freundschaften. Mentale Ressourcen, die man nicht supplementieren kann.</div></div>
+    </div>
+    <div class="quote-banner" style="margin-top:28px;">
+      <p>Trainiere nicht nur härter. <strong>Regeneriere klüger.</strong> Gib nicht nur mehr. <strong>Baue besser wieder auf.</strong> Der Abstand zwischen gut und Elite liegt nicht im Gym — er liegt in allem, was passiert, nachdem du es verlässt.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════ FOOTER ════════════════════════════════════ -->
+<div class="footer">
+  <div class="footer-sponsored">Sponsored by</div>
+
+  <!-- Logos im Footer -->
+  <div class="footer-logos">
+    <img src="pure-supplements-logo.png" alt="Pure Supplements"
+         style="height:52px;width:auto;object-fit:contain;"
+         onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+    <span style="display:none;font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:.1em;color:#C4952A;">PURE SUPPLEMENTS</span>
+
+    <div class="footer-logo-divider"></div>
+
+    <img src="pure-athletes-logo.png" alt="Pure Athletes"
+         style="height:52px;width:auto;object-fit:contain;"
+         onerror="this.style.display='none';this.nextElementSibling.style.display='block';">
+    <span style="display:none;font-family:'Bebas Neue',sans-serif;font-size:18px;letter-spacing:.1em;color:#CCCCCC;">PURE <span style="color:#C8102E;">ATHLETES</span></span>
+  </div>
+
+  <div class="footer-name">Juan David <span>Posada</span></div>
+  <div class="footer-site"><a href="https://www.puresupplements.eu" target="_blank">puresupplements.eu</a></div>
+  <div class="footer-divider"></div>
+  <div style="font-size:11px;color:#9A8040;letter-spacing:.08em;text-transform:uppercase;margin-bottom:20px;">High Performance Football Routine · 2026</div>
+
+  <!-- Finaler Rabattcode-Block -->
+  <div style="margin:0 auto 24px;max-width:380px;background:rgba(196,149,42,.08);border:1px solid rgba(196,149,42,.2);border-radius:10px;padding:16px 20px;">
+    <div style="font-size:10px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-bottom:6px;">Rabattcode</div>
+    <div style="font-family:'Bebas Neue',sans-serif;font-size:30px;letter-spacing:.12em;color:var(--gold);line-height:1;">POSADA05</div>
+    <div style="font-size:11px;color:var(--muted);margin-top:4px;">10% auf alle Produkte · puresupplements.eu</div>
+  </div>
+
+  <div class="footer-disclaimer">
+    Nahrungsergänzungsmittel sind kein Ersatz für eine abwechslungsreiche, ausgewogene Ernährung und einen gesunden Lebensstil. Diese Routine stellt keine medizinische Beratung dar und ersetzt nicht die Empfehlungen von Ärzten, Ernährungsberatern oder Sportwissenschaftlern. Alle Supplemente sollten individuell an Ernährungsgewohnheiten, Trainingsbelastung, Blutwerte und persönliche Bedürfnisse angepasst werden.
+  </div>
+</div>
+
+</body>
+</html>
